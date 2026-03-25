@@ -1,0 +1,76 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+# ── Build output ─────────────────────────────────────────
+target/
+*.jar
+*.war
+*.class
+
+# ── IntelliJ project files ───────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ── Maven wrapper cache ──────────────────────────────────
+.mvn/wrapper/maven-wrapper.jar
+
+# ── Environment files — NEVER commit these ───────────────
+.env
+.env.local
+.env.prod
+
+# ── AWS credentials — NEVER commit these ─────────────────
+.aws/
+aws-credentials*
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS files ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Docker ───────────────────────────────────────────────
+# Keep Dockerfile and docker-compose.yml — those are fine to commit
+# But never commit files with real passwords
+docker-compose.override.yml
+
+
